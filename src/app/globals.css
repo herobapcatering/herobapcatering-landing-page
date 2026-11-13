@@ -1,26 +1,108 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand-blue: #1C418C;
+  --color-brand-yellow: #F2CE1B;
+  --color-brand-blue-mid: #0A5DA6;
+  --color-brand-blue-light: #439FD9;
+  --color-brand-green: #96A61F;
+  --color-brand-green-light: #DCF4A2;
+  --color-bg-primary: #FAFAFA;
+  --color-bg-warm: #F8F4EF;
+  --color-text-dark: #1A1A2E;
+  --color-text-mid: #4A4A6A;
+  --color-text-light: #7A7A9A;
+  --font-heading: var(--font-poppins);
+  --font-body: var(--font-dm-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #FAFAFA;
+  color: #1A1A2E;
+  font-family: var(--font-dm-sans), 'DM Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-poppins), 'Poppins', system-ui, sans-serif;
+}
+
+/* Focus visible styles for accessibility */
+:focus-visible {
+  outline: 2px solid #1C418C;
+  outline-offset: 2px;
+}
+
+/* Smooth transitions for interactive elements */
+* {
+  transition-property: none;
+}
+
+button, a, input, .interactive {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F4EF;
+}
+::-webkit-scrollbar-thumb {
+  background: #439FD9;
+  border-radius: 3px;
+}
+
+/* Dashed SVG connector animation */
+@keyframes dashOffset {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+.connector-animated {
+  animation: dashOffset 1s linear infinite;
+}
+
+/* Badge pulse */
+@keyframes softPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.badge-pulse {
+  animation: softPulse 2.5s ease-in-out infinite;
+}
+
+/* Card hover lift */
+.card-hover {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(28, 65, 140, 0.12);
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease forwards;
 }

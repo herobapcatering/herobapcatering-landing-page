@@ -85,9 +85,10 @@ export function SectionHeader({
       </h2>
       {subtitle && (
         <p
-          className={`mt-4 text-base md:text-lg max-w-2xl ${centered ? "mx-auto" : ""} ${
+          className={`mt-4 text-base md:text-lg max-w-xl ${centered ? "mx-auto" : ""} ${
             light ? "text-white/80" : "text-[#4A4A6A]"
           }`}
+          style={{ textWrap: "balance" } as React.CSSProperties}
         >
           {subtitle}
         </p>

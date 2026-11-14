@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { SectionWrapper, Container, SectionHeader } from "@/components/ui/SectionWrapper";
 
 const COVERAGE_ITEMS = [
@@ -68,20 +69,23 @@ export function CoverageSection() {
           ))}
         </div>
 
-        {/* Map placeholder */}
+        {/* Bintaro map image */}
         <div className="max-w-2xl mx-auto">
           <div
-            className="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 aspect-video flex items-center justify-center"
+            className="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 aspect-video relative"
             aria-label="Peta rencana area layanan HEROBAP di Bintaro"
-            role="img"
           >
-            <div className="text-center p-8">
-              <span className="text-5xl mb-4 block" aria-hidden="true">🗺️</span>
-              <p className="font-heading font-semibold text-[#1C418C] text-lg mb-2">
-                Bintaro & Sekitarnya
-              </p>
-              <p className="text-sm text-[#4A4A6A] max-w-xs mx-auto leading-relaxed">
-                Peta detail cakupan layanan akan ditampilkan menjelang launch. Radius rencana ±10 km dari titik operasional.
+            <Image
+              src="/img/coverage/bintaro.jpg"
+              alt="Peta wilayah Bintaro — rencana area layanan HEROBAP"
+              fill
+              className="object-cover object-center"
+              sizes="(max-width: 768px) 100vw, 672px"
+            />
+            {/* Overlay label */}
+            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1C418C]/80 to-transparent px-6 py-4">
+              <p className="font-heading font-semibold text-white text-sm">
+                Bintaro & Sekitarnya — Radius rencana ±10 km
               </p>
             </div>
           </div>

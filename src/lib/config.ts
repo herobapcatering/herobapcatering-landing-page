@@ -32,7 +32,7 @@ export const PACKAGES = [
     id: "trial",
     name: "Trial",
     label: "Trial 1x Meal",
-    description: "Coba sekali, rasakan bedanya.",
+    description: "Kenali cita rasa HEROBAP lewat satu porsi pilihanmu.",
     meals: 1,
     duration: "1 meal",
     price: 50000,
@@ -42,16 +42,16 @@ export const PACKAGES = [
     note: null,
   },
   {
-    id: "weekly-single",
-    name: "Mingguan",
-    label: "Mingguan Lunch atau Dinner",
-    description: "5 hari kerja, satu porsi per hari.",
-    meals: 5,
-    duration: "5 hari kerja",
-    price: 375000,
-    priceFormatted: "Rp375.000",
-    highlight: false,
-    badge: null,
+    id: "monthly-double",
+    name: "Bulanan Combo",
+    label: "Bulanan Lunch & Dinner",
+    description: "20 hari kerja, dua porsi per hari.",
+    meals: 40,
+    duration: "20 hari kerja",
+    price: 2840000,
+    priceFormatted: "Rp2.840.000",
+    highlight: true,
+    badge: "Rekomendasi",
     note: null,
   },
   {
@@ -63,8 +63,8 @@ export const PACKAGES = [
     duration: "20 hari kerja",
     price: 1450000,
     priceFormatted: "Rp1.450.000",
-    highlight: true,
-    badge: "Paling Hemat",
+    highlight: false,
+    badge: null,
     note: null,
   },
   {
@@ -81,14 +81,14 @@ export const PACKAGES = [
     note: null,
   },
   {
-    id: "monthly-double",
-    name: "Bulanan Combo",
-    label: "Bulanan Lunch & Dinner",
-    description: "20 hari kerja, dua porsi per hari.",
-    meals: 40,
-    duration: "20 hari kerja",
-    price: 2840000,
-    priceFormatted: "Rp2.840.000",
+    id: "weekly-single",
+    name: "Mingguan",
+    label: "Mingguan Lunch atau Dinner",
+    description: "5 hari kerja, satu porsi per hari.",
+    meals: 5,
+    duration: "5 hari kerja",
+    price: 375000,
+    priceFormatted: "Rp375.000",
     highlight: false,
     badge: null,
     note: null,
@@ -110,97 +110,90 @@ export const PACKAGES = [
 
 export const FAQ_ITEMS = [
   {
-    id: "faq-1",
-    question: "Apa itu HEROBAP?",
+    id: "faq-herobap-audience",
+    question: "Apakah HEROBAP hanya untuk penderita yang memiliki tekanan darah tinggi dan gula darah tinggi?",
     answer:
-      "HEROBAP adalah layanan catering sehat bercita rasa rumahan yang dirancang untuk membantu penderita hipertensi, diabetes, dan siapa pun yang ingin menjalani pola makan lebih terencana. Kami menghadirkan hidangan lezat dengan pemilihan bahan yang cermat, disiapkan dengan penuh kepedulian.",
+      "Tidak, HEROBAP juga dapat menjadi pilihan bagi individu dan keluarga yang ingin menjalani pola makan lebih sehat dan terencana.",
   },
   {
-    id: "faq-2",
-    question: "Siapa yang cocok menggunakan HEROBAP?",
+    id: "faq-menu-nutrisi",
+    question: "Apakah menu HEROBAP bisa disesuaikan dengan kebutuhan nutrisi?",
     answer:
-      "HEROBAP cocok untuk siapa saja yang ingin menjalani pola makan lebih terencana — mulai dari penderita hipertensi dan diabetes, caregiver yang merawat anggota keluarga, hingga individu yang ingin menjaga gaya hidup sehat tanpa repot memasak setiap hari.",
+      "Ya. HEROBAP menyediakan pilihan menu yang dirancang dengan mempertimbangkan kebutuhan nutrisi pelanggan, khususnya kebutuhan rendah gula dan rendah natrium.",
   },
   {
-    id: "faq-3",
-    question: "Di mana area pengiriman HEROBAP?",
+    id: "faq-ongkir",
+    question: "Berapa maksimal jarak bebas ongkir?",
     answer:
-      "Layanan HEROBAP direncanakan mencakup wilayah Bintaro dan sekitarnya dalam radius ±10 km. Detail cakupan pengiriman akan dikonfirmasi saat launch. Daftarkan dirimu sekarang agar mendapat notifikasi pertama.",
+      "Jarak maksimal bebas ongkir adalah 10 KM",
   },
   {
-    id: "faq-4",
-    question: "Bagaimana cara berlangganan HEROBAP?",
+    id: "faq-langganan",
+    question: "Bagaimana sistem langganan HEROBAP?",
     answer:
-      "Daftarkan dirimu melalui form pre-launch di halaman ini. Setelah layanan resmi diluncurkan, kamu akan mendapat informasi selengkapnya mengenai proses berlangganan, pemilihan paket, dan jadwal pengiriman.",
+      "HEROBAP mempunyai sistem langganan 1 minggu dan 1 bulan pada hari kerja",
   },
   {
-    id: "faq-5",
-    question: "Apa saja pilihan paketnya?",
+    id: "faq-hari-libur",
+    question: "Apakah bisa berlanggan untuk Hari Libur (Sabtu/Minggu)?",
     answer:
-      "HEROBAP menawarkan beberapa paket: Trial 1x Meal untuk pertama kali mencoba, Mingguan (5 hari kerja) atau Bulanan (20 hari kerja) untuk Lunch atau Dinner, Paket Combo Lunch & Dinner, dan add-on Akhir Pekan. Semua harga tersedia di halaman ini.",
+      "Bisa, ada pilihan tambahan untuk Hari Libur jika ingin menambah hari langganan",
   },
   {
-    id: "faq-6",
-    question: "Apakah ada konsultasi gizi?",
+    id: "faq-estimasi-pengantaran",
+    question: "Kapan estimasi pengantaran HEROBAP?",
     answer:
-      "Kami berencana menghadirkan layanan konsultasi sebagai bagian dari pengalaman berlangganan HEROBAP. Detail dan ketersediaan konsultasi akan dikomunikasikan lebih lanjut setelah launch. Ikuti Instagram kami untuk update terbaru.",
+      "Estimasi jam pengantaran makanan untuk makan siang atau lunch sebelum jam 13:00 dan makan malam atau dinner sebelum jam 18:00",
   },
   {
-    id: "faq-7",
-    question: "Apakah kandungan nutrisi dijamin?",
+    id: "faq-aplikasi",
+    question: "Apa fungsi aplikasi HEROBAP?",
     answer:
-      "Kami menyiapkan menu dengan mempertimbangkan kandungan gizi yang sesuai. Informasi nutrisi terperinci akan tersedia setelah dilakukan validasi oleh tenaga ahli gizi dan dikonfirmasi melalui data resep aktual sebelum launch.",
+      "Aplikasi HEROBAP membantu pelanggan melakukan konsultasi gizi, pemesanan makanan, melihat informasi nutrisi, serta mencatat dan memantau tekanan darah dan kadar gula darah",
   },
   {
     id: "faq-8",
-    question: "Apakah HEROBAP menggantikan konsultasi dokter?",
+    question: "Apakah HEROBAP dapat menggantikan pengobatan dokter?",
     answer:
-      "Tidak. HEROBAP adalah layanan pendukung pola makan dan bukan pengganti diagnosis, pengobatan, atau arahan dokter. Selalu konsultasikan kondisi kesehatanmu dengan tenaga medis profesional.",
+      "Tidak. HEROBAP merupakan layanan pendukung pola makan sehat dan bukan pengganti pengobatan atau konsultasi medis. Pelanggan tetap perlu mengikuti arahan tenaga kesehatan yang menangani kondisinya.",
   },
 ] as const;
 
 export const BENEFITS = [
   {
-    id: "nikmat",
+    id: "personalisasi",
     icon: "🍽️",
-    title: "Tetap Nikmat",
+    title: "Personalisasi",
     description:
-      "Di tengah pilihan menu yang lebih terencana, cita rasa rumahan tetap menjadi prioritas kami.",
+      "Nikmati hidangan dengan cita rasa masakan rumah, setiap menu disesuaikan dengan kebutuhan dan kondisi kesehatan kamu.",
   },
   {
-    id: "terencana",
-    icon: "📅",
-    title: "Lebih Terencana",
-    description:
-      "Menu dirancang secara terstruktur untuk mendukung kebiasaan makan yang lebih konsisten.",
-  },
-  {
-    id: "hemat-waktu",
+    id: "efisien",
     icon: "⏱️",
-    title: "Hemat Waktu",
+    title: "Efisien",
     description:
-      "Tidak perlu repot memasak setiap hari. Fokus pada aktivitasmu, kami siapkan hidangannya.",
+      "Hemat waktu dengan perencanaan menu yang lebih praktis, agar kamu bisa lebih fokus menjalani aktivitas sehari-hari dan menjaga kesehatan.",
   },
   {
-    id: "terpantau",
+    id: "terintegrasi",
     icon: "📊",
-    title: "Lebih Terpantau",
+    title: "Terintegrasi",
     description:
-      "Fitur pemantauan nutrisi dan catatan kesehatan direncanakan hadir melalui aplikasi HEROBAP.",
-  },
-  {
-    id: "konsisten",
-    icon: "🎯",
-    title: "Lebih Konsisten",
-    description:
-      "Paket berlangganan membantu kamu menjaga rutinitas makan sehat tanpa perlu pengambilan keputusan harian.",
+      "Mulai dari konsultasi, pesan menu sesuai kebutuhanmu dan pantau perkembangan kesehatanmu. Semua bisa kamu lakukan di satu aplikasi.",
   },
   {
     id: "ramah-lingkungan",
     icon: "🌱",
     title: "Lebih Ramah Lingkungan",
     description:
-      "Kami berencana menghadirkan opsi kemasan ramah lingkungan. Detail program GoGreen akan dikonfirmasi saat launch.",
+      "Menghadirkan pilihan kemasan berbahan stainless steel yang dapat digunakan kembali.",
+  },
+  {
+    id: "bebas-biaya",
+    icon: "🎁",
+    title: "Bebas Biaya",
+    description:
+      "Nikmati layanan bebas ongkos kirim* dan konsultasi dengan ahli gizi.\n\n*maks. radius 10km",
   },
 ] as const;
 
@@ -208,32 +201,29 @@ export const HOW_IT_WORKS = [
   {
     step: 1,
     title: "Daftar",
-    description: "Isi form pre-launch dan jadilah yang pertama mengetahui saat HEROBAP hadir di Bintaro.",
+    description: "Isi formulir pre-launch, dan jadilah salah satu yang pertama untuk mendapatkan kabar saat HEROBAP hadir di Bintaro.",
     icon: "📝",
     isLive: true,
   },
   {
     step: 2,
     title: "Konsultasi",
-    description: "Ceritakan kebutuhan dan preferensimu. Tim kami akan membantu menentukan pilihan yang tepat.",
+    description: "Ceritakan kebutuhan makan dan seleramu, lalu tim profesional kami akan membantu kamu memilih menu yang sesuai.",
     icon: "💬",
     isLive: false,
-    plannedLabel: "Direncanakan setelah launch",
   },
   {
     step: 3,
-    title: "Pilih Pahlawanmu",
+    title: "Pilih Paketmu",
     description: "Pilih paket yang paling sesuai dengan jadwal dan kebutuhanmu — mingguan atau bulanan.",
     icon: "🦸",
     isLive: false,
-    plannedLabel: "Direncanakan setelah launch",
   },
   {
     step: 4,
     title: "Nikmati & Pantau Progresmu",
-    description: "Terima hidangan lezat setiap hari dan pantau perjalanan sehatmu melalui aplikasi HEROBAP.",
+    description: "Nikmati hidangan lezat setiap hari dan pantau perkembangan kesehatanmu melalui aplikasi HEROBAP.",
     icon: "🌟",
     isLive: false,
-    plannedLabel: "Rencana pengalaman layanan setelah launch",
   },
 ] as const;

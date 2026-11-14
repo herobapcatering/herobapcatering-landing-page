@@ -17,6 +17,11 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
+  icons: {
+    icon: [{ url: "/favicon.png", sizes: "16x16", type: "image/png" }],
+    shortcut: "/favicon.png",
+    apple: "/img/logo/favicon.png",
+  },
   title: "HEROBAP | Catering Sehat di Bintaro untuk Pola Makan Terencana",
   description:
     "Kenali HEROBAP, catering sehat bercita rasa rumahan dengan pilihan paket mingguan dan bulanan. Segera hadir di Bintaro. Daftar pre-launch sekarang.",

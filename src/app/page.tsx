@@ -1,7 +1,6 @@
 import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { PrelaunchForm } from "@/components/sections/PrelaunchForm";
 import { SuperpowersSection } from "@/components/sections/SuperpowersSection";
 import { BenefitsSection } from "@/components/sections/BenefitsSection";
 import { HowItWorksSection } from "@/components/sections/HowItWorksSection";
@@ -24,31 +23,28 @@ export default function HomePage() {
       <Navigation />
 
       <main id="main-content" role="main">
-        {/* 01 — Hero */}
+        {/* 01 — Hero + Pre-launch Form (glass card, right column) */}
         <HeroSection />
 
-        {/* 02 — Pre-launch Form (PRIMARY CONVERSION) */}
-        <PrelaunchForm />
-
-        {/* 03 — Kekuatan Super */}
+        {/* 02 — Kekuatan Super */}
         <SuperpowersSection />
 
-        {/* 04 — Product Benefits */}
+        {/* 03 — Product Benefits */}
         <BenefitsSection />
 
-        {/* 05 — How It Works */}
+        {/* 04 — How It Works */}
         <HowItWorksSection />
 
-        {/* 06 — Pricing */}
+        {/* 05 — Pricing */}
         <PricingSection />
 
-        {/* 07 — Coverage & Service */}
+        {/* 06 — Coverage & Service */}
         <CoverageSection />
 
-        {/* 08 — FAQ */}
+        {/* 07 — FAQ */}
         <FAQSection />
 
-        {/* 09 — Closing CTA */}
+        {/* 08 — Closing CTA */}
         <ClosingCTASection />
       </main>
 

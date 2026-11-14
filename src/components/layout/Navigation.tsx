@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 
 const NAV_LINKS = [
@@ -12,15 +13,7 @@ const NAV_LINKS = [
 ];
 
 export function Navigation() {
-  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 20);
-    handleScroll();
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   const handleNavClick = (href: string) => {
     setMenuOpen(false);
@@ -30,40 +23,34 @@ export function Navigation() {
     }
   };
 
+  // Close mobile menu on resize to desktop
+  useEffect(() => {
+    const handleResize = () => { if (window.innerWidth >= 768) setMenuOpen(false); };
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100"
-          : "bg-transparent"
-      }`}
+      className="fixed top-0 left-0 right-0 z-50 bg-[#F7F8FA] shadow-sm border-b border-gray-200"
       role="banner"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 md:h-18">
-          {/* Logo */}
+        <div className="flex items-center justify-between h-20">
+          {/* Logo — 80×80 */}
           <Link
             href="/"
-            className="flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C418C] rounded-lg"
+            className="flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C418C] rounded-lg"
             aria-label="HEROBAP — Beranda"
           >
-            <div className="flex items-center gap-2">
-              <div
-                className="w-9 h-9 rounded-xl bg-[#1C418C] flex items-center justify-center shadow-sm"
-                aria-hidden="true"
-              >
-                <span className="text-[#F2CE1B] font-bold text-lg leading-none font-heading">
-                  H
-                </span>
-              </div>
-              <span
-                className={`font-heading font-bold text-xl tracking-tight transition-colors ${
-                  scrolled ? "text-[#1C418C]" : "text-white"
-                }`}
-              >
-                HEROBAP
-              </span>
-            </div>
+            <Image
+              src="/img/logo/logo utama1.png"
+              alt="HEROBAP"
+              width={80}
+              height={80}
+              className="w-20 h-20 object-contain"
+              priority
+            />
           </Link>
 
           {/* Desktop nav */}
@@ -75,11 +62,7 @@ export function Navigation() {
               <button
                 key={link.href}
                 onClick={() => handleNavClick(link.href)}
-                className={`font-medium text-sm transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C418C] rounded px-1 py-0.5 ${
-                  scrolled
-                    ? "text-[#4A4A6A] hover:text-[#1C418C]"
-                    : "text-white/90 hover:text-white"
-                }`}
+                className="font-medium text-sm cursor-pointer text-[#454763] hover:text-[#1C418C] hover:bg-[#DCF4A2]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C418C] rounded px-2 py-1 transition-colors"
               >
                 {link.label}
               </button>
@@ -89,15 +72,13 @@ export function Navigation() {
               onClick={() => handleNavClick("#daftar")}
               className="ml-2"
             >
-              Daftar
+              Klaim Promo
             </Button>
           </nav>
 
           {/* Mobile menu button */}
           <button
-            className={`md:hidden p-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C418C] ${
-              scrolled ? "text-[#1C418C]" : "text-white"
-            }`}
+            className="md:hidden p-2 rounded-lg text-[#454763] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C418C]"
             onClick={() => setMenuOpen((v) => !v)}
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
@@ -111,19 +92,9 @@ export function Navigation() {
               aria-hidden="true"
             >
               {menuOpen ? (
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M6 18L18 6M6 6l12 12"
-                />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
               ) : (
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M4 6h16M4 12h16M4 18h16"
-                />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
               )}
             </svg>
           </button>
@@ -134,7 +105,7 @@ export function Navigation() {
       {menuOpen && (
         <div
           id="mobile-menu"
-          className="md:hidden bg-white border-t border-gray-100 shadow-lg"
+          className="md:hidden bg-[#F7F8FA] border-t border-gray-200 shadow-lg"
           role="navigation"
           aria-label="Navigasi mobile"
         >
@@ -143,7 +114,7 @@ export function Navigation() {
               <button
                 key={link.href}
                 onClick={() => handleNavClick(link.href)}
-                className="text-left px-4 py-3 rounded-xl font-medium text-[#4A4A6A] hover:text-[#1C418C] hover:bg-[#1C418C]/5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C418C]"
+                className="text-left px-4 py-3 rounded-xl font-medium text-[#454763] hover:text-[#1C418C] hover:bg-[#DCF4A2]/40 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C418C]"
               >
                 {link.label}
               </button>
@@ -153,7 +124,7 @@ export function Navigation() {
               onClick={() => handleNavClick("#daftar")}
               className="mt-2 w-full"
             >
-              Daftar Sekarang
+              Klaim Promo
             </Button>
           </div>
         </div>

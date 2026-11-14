@@ -59,15 +59,6 @@ export function PricingSection() {
             <PricingCard key={pkg.id} pkg={pkg} onCta={handleCta} />
           ))}
         </div>
-
-        {/* Business rules note */}
-        <div className="mt-10 max-w-2xl mx-auto text-center">
-          <p className="text-sm text-[#7A7A9A] leading-relaxed">
-            Mingguan = 5 hari kerja (Senin–Jumat). Bulanan = 20 hari kerja.
-            Harga bersifat provisional dan dapat berubah setelah konfirmasi resmi.
-            Detail eligibilitas add-on akhir pekan akan dikonfirmasi saat launch.
-          </p>
-        </div>
       </Container>
     </SectionWrapper>
   );
@@ -211,6 +202,7 @@ function getPkgFeatures(id: string): string[] {
   const features: Record<string, string[]> = {
     trial: [
       "1x porsi pilihan menu",
+      "Lunch atau Dinner",
       "Dikirim ke lokasi kamu",
       "Cocok untuk pertama coba",
     ],

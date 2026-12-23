@@ -1,28 +1,47 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-brand-blue: #1C418C;
-  --color-brand-yellow: #F2CE1B;
-  --color-brand-blue-mid: #0A5DA6;
-  --color-brand-blue-light: #439FD9;
-  --color-brand-green: #96A61F;
+  /* ── Brand palette ── */
+  --color-cream:        #F8F4EF;
+  --color-offwhite:     #FAFAFA;
+  --color-blue:         #0A5DA6;
+  --color-yellow:       #F2CE1B;
+  --color-charcoal:     #343B43;
+  --color-olive:        #96A61F;
+
+  /* ── Legacy aliases kept for existing sections ── */
+  --color-brand-blue:        #0A5DA6;
+  --color-brand-yellow:      #F2CE1B;
+  --color-brand-blue-mid:    #0A5DA6;
+  --color-brand-blue-light:  #439FD9;
+  --color-brand-green:       #96A61F;
   --color-brand-green-light: #DCF4A2;
-  --color-bg-primary: #FAFAFA;
-  --color-bg-warm: #F8F4EF;
-  --color-text-dark: #1A1A2E;
-  --color-text-mid: #4A4A6A;
-  --color-text-light: #7A7A9A;
+  --color-bg-primary:        #FAFAFA;
+  --color-bg-warm:           #F8F4EF;
+  --color-text-dark:         #343B43;
+  --color-text-mid:          #4A4A6A;
+  --color-text-light:        #7A7A9A;
+
   --font-heading: var(--font-poppins);
-  --font-body: var(--font-dm-sans);
+  --font-body:    var(--font-dm-sans);
 }
 
 html {
   scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 body {
   background: #FAFAFA;
-  color: #1A1A2E;
+  color: #343B43;
   font-family: var(--font-dm-sans), 'DM Sans', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -32,16 +51,12 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-poppins), 'Poppins', system-ui, sans-serif;
 }
 
-/* Focus visible styles for accessibility */
 :focus-visible {
-  outline: 2px solid #1C418C;
+  outline: 2px solid #0A5DA6;
   outline-offset: 2px;
 }
 
-/* Smooth transitions for interactive elements */
-* {
-  transition-property: none;
-}
+* { transition-property: none; }
 
 button, a, input, .interactive {
   transition-property: color, background-color, border-color, box-shadow, transform, opacity;
@@ -49,60 +64,26 @@ button, a, input, .interactive {
   transition-duration: 200ms;
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: #F8F4EF;
-}
-::-webkit-scrollbar-thumb {
-  background: #439FD9;
-  border-radius: 3px;
-}
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F8F4EF; }
+::-webkit-scrollbar-thumb { background: #0A5DA6; border-radius: 3px; }
 
-/* Dashed SVG connector animation */
-@keyframes dashOffset {
-  to {
-    stroke-dashoffset: -20;
-  }
-}
+@keyframes dashOffset { to { stroke-dashoffset: -20; } }
+.connector-animated { animation: dashOffset 1s linear infinite; }
 
-.connector-animated {
-  animation: dashOffset 1s linear infinite;
-}
+@keyframes softPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.7; } }
+.badge-pulse { animation: softPulse 2.5s ease-in-out infinite; }
 
-/* Badge pulse */
-@keyframes softPulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.7; }
-}
-
-.badge-pulse {
-  animation: softPulse 2.5s ease-in-out infinite;
-}
-
-/* Card hover lift */
 .card-hover {
   transition: transform 200ms ease, box-shadow 200ms ease;
 }
 .card-hover:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 32px rgba(28, 65, 140, 0.12);
+  box-shadow: 0 12px 32px rgba(10, 93, 166, 0.12);
 }
 
-/* Fade-in animation */
 @keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
-
-.fade-in-up {
-  animation: fadeInUp 0.6s ease forwards;
-}
+.fade-in-up { animation: fadeInUp 0.6s ease forwards; }

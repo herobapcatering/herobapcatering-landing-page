@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
-import { SOCIAL_LINKS, SITE_CONFIG } from "@/lib/config";
+import Image from "next/image";
+import { SOCIAL_LINKS } from "@/lib/config";
 
 const SOCIAL_ITEMS = [
   {
@@ -50,48 +51,72 @@ const SOCIAL_ITEMS = [
   },
 ];
 
+const NAV_LINKS = [
+  { label: "Tentang Kami",  href: "#tentang-kami" },
+  { label: "Cara Kerja",    href: "#cara-kerja"   },
+  { label: "Harga",         href: "#paket"         },
+  { label: "FAQ",           href: "#faq"           },
+];
+
 const CURRENT_YEAR = 2026;
 
 export function Footer() {
-  const currentYear = CURRENT_YEAR;
-
   return (
     <footer className="bg-[#1A1A2E] text-white" role="contentinfo">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        {/* Top section */}
+
+        {/* Top grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10 pb-10 border-b border-white/10">
-          {/* Brand */}
+
+          {/* Brand column */}
           <div className="md:col-span-1">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 rounded-xl bg-[#1C418C] flex items-center justify-center">
-                <span className="text-[#F2CE1B] font-bold text-lg font-heading">H</span>
-              </div>
-              <span className="font-heading font-bold text-xl text-white">HEROBAP</span>
+            {/* Footer logo */}
+            <div className="mb-4">
+              <Image
+                src="/img/redesign/logo-footer.webp"
+                alt="HEROBAP"
+                width={180}
+                height={57}
+                className="h-10 w-auto object-contain"
+              />
             </div>
-            <p className="text-white/60 text-sm leading-relaxed mb-4">
-              Catering sehat bercita rasa rumahan untuk pola makan yang lebih terencana.
-              Segera hadir di Bintaro.
-            </p>
-            <p className="text-[#F2CE1B] text-sm font-medium italic">
+
+            {/* Tagline */}
+            <p className="text-[#F2CE1B] text-sm font-medium italic mb-4">
               Your Everyday Food Hero
+            </p>
+
+            {/* Bintaro map thumbnail */}
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Bintaro%2C+Indonesia"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block rounded-xl overflow-hidden border border-white/10 hover:border-white/30 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2CE1B]"
+              aria-label="Lihat area Bintaro di Google Maps"
+              title="Area layanan: Bintaro, Indonesia"
+            >
+              <Image
+                src="/img/coverage/bintaro.jpg"
+                alt="Peta wilayah Bintaro — area rencana layanan HEROBAP"
+                width={630}
+                height={367}
+                className="w-36 h-auto object-cover opacity-80 hover:opacity-100 transition-opacity"
+                sizes="144px"
+              />
+            </a>
+            <p className="mt-2 text-white/40 text-xs">
+              Bintaro, Indonesia
             </p>
           </div>
 
-          {/* Quick links */}
+          {/* Navigation column */}
           <div>
             <h3 className="font-heading font-semibold text-sm uppercase tracking-widest text-white/50 mb-4">
               Navigasi
             </h3>
             <nav aria-label="Navigasi footer">
               <ul className="space-y-2">
-                {[
-                  { label: "Beranda", href: "#hero" },
-                  { label: "Manfaat", href: "#manfaat" },
-                  { label: "Cara Kerja", href: "#cara-kerja" },
-                  { label: "Pilihan Paket", href: "#paket" },
-                  { label: "Area Layanan", href: "#coverage" },
-                  { label: "FAQ", href: "#faq" },
-                ].map((link) => (
+                {NAV_LINKS.map((link) => (
                   <li key={link.href}>
                     <a
                       href={link.href}
@@ -105,10 +130,10 @@ export function Footer() {
             </nav>
           </div>
 
-          {/* Contact & Social */}
+          {/* Social + Legal column */}
           <div>
             <h3 className="font-heading font-semibold text-sm uppercase tracking-widest text-white/50 mb-4">
-              Ikuti Kami
+              Hubungi Kami
             </h3>
             <div className="flex flex-wrap gap-3 mb-6">
               {SOCIAL_ITEMS.map((social) => (
@@ -117,7 +142,7 @@ export function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white/70 hover:bg-[#1C418C] hover:text-white transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2CE1B]"
+                  className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white/70 hover:bg-[#0A5DA6] hover:text-white transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2CE1B]"
                   aria-label={`Kunjungi HEROBAP di ${social.name}`}
                 >
                   {social.icon}
@@ -126,10 +151,10 @@ export function Footer() {
             </div>
 
             <div>
-              <h4 className="font-heading font-semibold text-sm uppercase tracking-widest text-white/50 mb-3">
+              <h4 className="font-heading font-semibold text-xs uppercase tracking-widest text-white/40 mb-2">
                 Legal
               </h4>
-              <ul className="space-y-2">
+              <ul className="space-y-1">
                 <li>
                   <Link
                     href="/kebijakan-privasi"
@@ -147,20 +172,16 @@ export function Footer() {
         <div className="mb-8 max-w-3xl mx-auto">
           <div className="bg-white/5 rounded-2xl p-4 border border-white/10">
             <p className="text-white/40 text-xs text-center leading-relaxed">
-              <strong className="text-white/60">Penting:</strong> HEROBAP merupakan layanan pendukung pola makan dan bukan pengganti diagnosis, pengobatan, atau arahan dokter. Selalu konsultasikan kondisi kesehatanmu dengan tenaga medis profesional.
+              <strong className="text-white/60">Penting:</strong> HEROBAP merupakan layanan pendukung pola makan dan bukan pengganti diagnosis, pengobatan, atau arahan dokter.
             </p>
           </div>
         </div>
 
         {/* Bottom bar */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/40">
-          <p>
-            &copy; {currentYear} HEROBAP / {SITE_CONFIG.domain}. Hak cipta dilindungi undang-undang.
-          </p>
-          <p className="text-center sm:text-right">
-            Dibuat dengan ❤️ untuk pola makan yang lebih sehat
-          </p>
+        <div className="text-center text-xs text-white/40">
+          <p>&copy; {CURRENT_YEAR} HEROBAP. Hak cipta dilindungi undang-undang.</p>
         </div>
+
       </div>
     </footer>
   );

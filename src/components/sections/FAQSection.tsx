@@ -123,13 +123,13 @@ export function FAQSection() {
 
             {/* Maskot */}
             <div className="flex justify-center lg:justify-start">
-              <div className="relative w-48 h-48 lg:w-56 lg:h-56">
+              <div className="relative w-56 h-80 lg:w-64 lg:h-96">
                 <Image
-                  src="/img/redesign/faq-maskot.webp"
+                  src="/img/redesign/faq-maskot-pose.webp"
                   alt="Maskot HEROBAP — pahlawan catering sehat"
                   fill
                   className="object-contain object-bottom"
-                  sizes="(max-width: 1023px) 192px, 224px"
+                  sizes="(max-width: 1023px) 224px, 256px"
                 />
               </div>
             </div>

@@ -14,7 +14,7 @@ const NAV_LINKS = [
 function scrollToId(id: string) {
   const el = document.getElementById(id);
   if (!el) return;
-  const top = el.getBoundingClientRect().top + window.scrollY - 88;
+  const top = el.getBoundingClientRect().top + window.scrollY - 72;
   window.scrollTo({ top, behavior: "smooth" });
 }
 
@@ -40,7 +40,7 @@ export function Navigation() {
       role="banner"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-16">
 
           {/* Logo */}
           <Link
@@ -54,7 +54,7 @@ export function Navigation() {
               alt="HEROBAP"
               width={62}
               height={56}
-              className="h-14 w-auto object-contain"
+              className="h-12 w-auto object-contain"
               priority
             />
           </Link>
@@ -74,7 +74,7 @@ export function Navigation() {
               onClick={() => handleNavClick("daftar")}
               className="ml-3 px-5 py-2.5 rounded-full bg-[#F2CE1B] text-[#343B43] font-semibold text-sm cursor-pointer hover:bg-[#e0be0f] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2CE1B] focus-visible:ring-offset-2 transition-colors"
             >
-              Klaim Promo
+              Daftar Pre-Launch
             </button>
           </nav>
 
@@ -119,7 +119,7 @@ export function Navigation() {
               onClick={() => handleNavClick("daftar")}
               className="mt-2 w-full px-5 py-3 rounded-full bg-[#F2CE1B] text-[#343B43] font-semibold text-sm cursor-pointer hover:bg-[#e0be0f] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2CE1B] transition-colors"
             >
-              Klaim Promo
+              Daftar Pre-Launch
             </button>
           </div>
         </div>

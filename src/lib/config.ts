@@ -111,7 +111,7 @@ export const PACKAGES = [
 export const FAQ_ITEMS = [
   {
     id: "faq-herobap-audience",
-    question: "Apakah HEROBAP hanya untuk penderita yang memiliki tekanan darah tinggi dan gula darah tinggi?",
+    question: "Apakah HEROBAP hanya untuk penderita tekanan darah tinggi dan gula darah tinggi?",
     answer:
       "Tidak, HEROBAP juga dapat menjadi pilihan bagi individu dan keluarga yang ingin menjalani pola makan lebih sehat dan terencana.",
   },
@@ -125,25 +125,25 @@ export const FAQ_ITEMS = [
     id: "faq-ongkir",
     question: "Berapa maksimal jarak bebas ongkir?",
     answer:
-      "Jarak maksimal bebas ongkir adalah 10 KM",
+      "Jarak maksimal bebas ongkir adalah 10 km.",
   },
   {
     id: "faq-langganan",
     question: "Bagaimana sistem langganan HEROBAP?",
     answer:
-      "HEROBAP mempunyai sistem langganan 1 minggu dan 1 bulan pada hari kerja",
+      "HEROBAP mempunyai sistem langganan 1 minggu dan 1 bulan pada hari kerja.",
   },
   {
     id: "faq-hari-libur",
-    question: "Apakah bisa berlanggan untuk Hari Libur (Sabtu/Minggu)?",
+    question: "Apakah bisa berlangganan untuk Hari Libur (Sabtu/Minggu)?",
     answer:
-      "Bisa, ada pilihan tambahan untuk Hari Libur jika ingin menambah hari langganan",
+      "Bisa, ada pilihan tambahan untuk Hari Libur jika ingin menambah hari langganan.",
   },
   {
     id: "faq-estimasi-pengantaran",
     question: "Kapan estimasi pengantaran HEROBAP?",
     answer:
-      "Estimasi jam pengantaran makanan untuk makan siang atau lunch sebelum jam 13:00 dan makan malam atau dinner sebelum jam 18:00",
+      "Estimasi jam pengantaran makanan untuk makan siang atau lunch sebelum jam 13.00 dan makan malam atau dinner sebelum jam 18.00.",
   },
   {
     id: "faq-aplikasi",

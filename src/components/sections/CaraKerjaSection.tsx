@@ -4,10 +4,10 @@ import Image from "next/image";
 function UspBadge({ number, label }: { number: string; label: string }) {
   return (
     <div className="inline-flex items-center gap-2 mb-3">
-      <span className="inline-flex items-center justify-center w-7 h-7 rounded-full text-xs font-bold bg-[#F2CE1B]/30 text-[#F2CE1B] flex-shrink-0">
+      <span className="inline-flex items-center justify-center w-7 h-7 rounded-full text-xs font-bold bg-[#96A61F]/15 text-[#96A61F] flex-shrink-0">
         {number}
       </span>
-      <span className="text-xs font-semibold uppercase tracking-widest text-[#F2CE1B]">
+      <span className="text-xs font-semibold uppercase tracking-widest text-[#96A61F]">
         {label}
       </span>
     </div>

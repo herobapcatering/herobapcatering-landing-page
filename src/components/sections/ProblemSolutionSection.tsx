@@ -63,7 +63,7 @@ export function ProblemSolutionSection() {
                 Makanan Sehat Lebih Praktis.
               </h2>
               <p className="text-[#343B43] text-base leading-relaxed mb-4">
-                HEROBAP menghadirkan makanan sehat bercita rasa keluarga dengan pilihan menu yang beragam. Disertakan menu yang bisa disusuaikan sesuai kebutuhan nutrisi keluarga, dilengkapi konsultasi gizi gratis dan aplikasi pemantau pola makan sehat.
+                HEROBAP menghadirkan makanan sehat bercita rasa keluarga dengan pilihan menu yang beragam. Menu dapat disesuaikan dengan kebutuhan nutrisi keluarga, dilengkapi konsultasi gizi gratis dan aplikasi pemantau pola makan sehat.
               </p>
             </div>
 

@@ -7,7 +7,7 @@ import { trackHeroCtaClick } from "@/lib/analytics";
 function scrollToId(id: string) {
   const el = document.getElementById(id);
   if (!el) return;
-  const top = el.getBoundingClientRect().top + window.scrollY - 88;
+  const top = el.getBoundingClientRect().top + window.scrollY - 72;
   window.scrollTo({ top, behavior: "smooth" });
 }
 
@@ -20,14 +20,14 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="bg-[#0A5DA6] pt-20 overflow-hidden"
+      className="bg-[#0A5DA6] pt-16 overflow-hidden"
       aria-labelledby="hero-headline"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 items-end min-h-[calc(100vh-80px)]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center py-8 lg:py-14">
 
           {/* ── Left column: copy ── */}
-          <div className="py-12 lg:py-16 xl:py-20 text-center lg:text-left order-2 lg:order-1 self-center">
+          <div className="text-center lg:text-left order-2 lg:order-1 self-center">
 
             {/* Location label */}
             <div className="inline-flex items-center gap-2 mb-5 justify-center lg:justify-start">
@@ -40,7 +40,7 @@ export function HeroSection() {
             {/* Headline */}
             <h1
               id="hero-headline"
-              className="font-heading font-extrabold leading-[1.1] text-4xl sm:text-5xl lg:text-5xl xl:text-[3.5rem] mb-6"
+              className="font-heading font-extrabold leading-[1.1] text-3xl sm:text-4xl lg:text-5xl mb-5"
             >
               <span className="text-[#FAFAFA] block">MAKAN ENAK,</span>
               <span className="text-[#FAFAFA] block">HIDUP SEHAT,</span>
@@ -52,7 +52,7 @@ export function HeroSection() {
               Solusi katering sehat keluarga dengan hidangan rumahan rendah gula
               dan garam.
             </p>
-            <p className="text-white/70 text-base lg:text-lg leading-relaxed mb-10 max-w-md mx-auto lg:mx-0">
+            <p className="text-white/70 text-base lg:text-lg leading-relaxed mb-8 max-w-md mx-auto lg:mx-0">
               Nikmati kemudahan pemesanan dan pemantauan kesehatan dalam satu
               aplikasi.
             </p>
@@ -74,19 +74,19 @@ export function HeroSection() {
           </div>
 
           {/* ── Right column: food photography ── */}
-          <div className="order-1 lg:order-2 flex items-end justify-center lg:justify-end">
+          <div className="order-1 lg:order-2 flex items-center justify-center lg:justify-end">
             {/*
               Hero image: 1254x1254 square.
               Mobile: constrained width, sits above the text.
               Desktop: fills the right column, aligns to bottom of section.
             */}
-            <div className="relative w-full max-w-sm sm:max-w-md lg:max-w-none">
+            <div className="relative w-full max-w-sm sm:max-w-md lg:max-w-[500px]">
               <Image
-                src="/img/redesign/hero.webp"
+                src="/img/redesign/hero-bawang-goreng.webp"
                 alt="Hidangan sehat HEROBAP — bento tray stainless steel berisi nasi merah, protein, dan sayuran segar di atas meja kayu"
                 width={1254}
                 height={1254}
-                className="w-full h-auto object-cover object-top rounded-t-2xl lg:rounded-tl-2xl lg:rounded-tr-none"
+                className="w-full h-auto rounded-2xl"
                 priority
                 sizes="(max-width: 1023px) 90vw, 50vw"
               />

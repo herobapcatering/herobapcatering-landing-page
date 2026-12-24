@@ -46,7 +46,7 @@ const PACKAGES: PkgDef[] = [
     subtitle: "Makan siang dan malam untuk 20 hari kerja.",
     originalPrice: "Rp3.000.000",
     promoPrice: "Rp2.839.999",
-    saving: "Hemat Rp160.000",
+    saving: "Hemat Rp160.001",
     priceNote: "Hanya Rp71.000 per porsi",
     features: [
       "40 porsi / 20 hari kerja",
@@ -62,7 +62,7 @@ const PACKAGES: PkgDef[] = [
     subtitle: "Jadwalkan makananmu untuk 20 hari kerja.",
     originalPrice: "Rp1.500.000",
     promoPrice: "Rp1.449.999",
-    saving: "Hemat Rp50.000",
+    saving: "Hemat Rp50.001",
     priceNote: "Hanya Rp72.500 per porsi",
     features: [
       "20 porsi / 20 hari kerja",
@@ -78,7 +78,7 @@ const PACKAGES: PkgDef[] = [
     subtitle: "Makan siang dan malam selama lima hari.",
     originalPrice: "Rp750.000",
     promoPrice: "Rp734.999",
-    saving: "Hemat Rp15.000",
+    saving: "Hemat Rp15.001",
     priceNote: "Hanya Rp73.500 per porsi",
     features: [
       "10 porsi / 5 hari kerja",

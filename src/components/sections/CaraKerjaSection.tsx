@@ -65,11 +65,11 @@ export function CaraKerjaSection() {
         </article>
 
         {/* Cards 02 + 03 — half-width side by side */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-y-0">
 
           {/* Card 02 — yellow, heading above image */}
           <article
-            className="bg-[#F2CE1B] rounded-2xl overflow-hidden flex flex-col"
+            className="bg-[#F2CE1B] rounded-2xl overflow-hidden flex flex-col md:grid md:grid-rows-subgrid md:row-span-3 md:gap-0"
             aria-labelledby="usp-rasa-heading"
           >
             <div className="p-6 pb-3">
@@ -81,9 +81,9 @@ export function CaraKerjaSection() {
                 Nikmati Menu Personal Bercita Rasa Rumahan.
               </h3>
             </div>
-            <div className="relative w-full aspect-[1400/784] flex-1">
+            <div className="relative w-full aspect-[8/5]">
               <Image
-                src="/img/redesign/usp-rasa-bawang-goreng.webp"
+                src="/img/redesign/usp-rasa-bawang-goreng-v2.webp"
                 alt="Menu katering HEROBAP — hidangan rendah gula dan garam bercita rasa rumahan"
                 fill
                 className="object-contain"
@@ -99,7 +99,7 @@ export function CaraKerjaSection() {
 
           {/* Card 03 — off-white, heading above image */}
           <article
-            className="bg-[#FAFAFA] rounded-2xl overflow-hidden border border-gray-100 flex flex-col"
+            className="bg-[#FAFAFA] rounded-2xl overflow-hidden border border-gray-100 flex flex-col md:grid md:grid-rows-subgrid md:row-span-3 md:gap-0"
             aria-labelledby="usp-pengingat-heading"
           >
             <div className="p-6 pb-3">
@@ -111,7 +111,7 @@ export function CaraKerjaSection() {
                 Jaga Rutinitas Harian.
               </h3>
             </div>
-            <div className="relative w-full aspect-[4/3] flex-1 bg-white">
+            <div className="relative w-full aspect-[8/5] bg-white">
               <Image
                 src="/img/redesign/usp-pengingat-v2.webp"
                 alt="Fitur pengingat aplikasi HEROBAP — notifikasi jadwal minum obat dan waktu makan"

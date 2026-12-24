@@ -213,7 +213,7 @@ export function PrelaunchSection() {
             <span className="inline-block mb-3 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest bg-[#0A5DA6]/10 text-[#0A5DA6]">
               Pre-Launch
             </span>
-            <h2 className="font-heading font-bold text-2xl md:text-3xl text-[#343B43] leading-tight mb-2">
+            <h2 className="font-heading font-bold text-2xl md:text-3xl text-[#0A5DA6] leading-tight mb-2">
               SIAPKAN PERJALANANMU
             </h2>
             <p className="text-[#4A4A6A] text-base leading-relaxed">

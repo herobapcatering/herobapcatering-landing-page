@@ -55,7 +55,7 @@ export function ProblemSolutionSection() {
               </span>
               <h2
                 id="solution-heading"
-                className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#343B43] leading-tight mb-5"
+                className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#0A5DA6] leading-tight mb-5"
               >
                 Makan Sehat Lebih Praktis
               </h2>

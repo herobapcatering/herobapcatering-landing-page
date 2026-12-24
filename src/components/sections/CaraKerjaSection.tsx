@@ -83,7 +83,7 @@ export function CaraKerjaSection() {
             </div>
             <div className="relative w-full aspect-[16/9] flex-1">
               <Image
-                src="/img/redesign/usp-rasa.webp"
+                src="/img/redesign/usp-rasa-bawang-goreng.webp"
                 alt="Menu katering HEROBAP — hidangan rendah gula dan garam bercita rasa rumahan"
                 fill
                 className="object-cover"
@@ -178,7 +178,7 @@ export function CaraKerjaSection() {
             </div>
             <div className="relative w-full aspect-[4/3] md:aspect-auto md:h-full min-h-[220px] order-2">
               <Image
-                src="/img/redesign/usp-ramah-lingkungan.webp"
+                src="/img/redesign/usp-stainless.webp"
                 alt="Kemasan stainless steel reusable HEROBAP — pilihan ramah lingkungan"
                 fill
                 className="object-cover"

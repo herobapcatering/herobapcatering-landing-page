@@ -115,7 +115,7 @@ export function FAQSection() {
             <div className="flex justify-center lg:justify-start">
               <div className="relative w-56 h-80 lg:w-64 lg:h-96">
                 <Image
-                  src="/img/redesign/faq-maskot-pose.webp"
+                  src="/img/redesign/faq-maskot-mikir.webp"
                   alt="Maskot HEROBAP — pahlawan catering sehat"
                   fill
                   className="object-contain object-bottom"

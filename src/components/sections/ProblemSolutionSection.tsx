@@ -14,7 +14,7 @@ export function ProblemSolutionSection() {
             <div className="order-1">
               <div className="relative w-full overflow-hidden rounded-2xl">
                 <Image
-                  src="/img/redesign/keluarga-herobap.webp"
+                  src="/img/redesign/keluarga-herobap-v2.webp"
                   alt="Keluarga HEROBAP menerima hidangan sehat — solusi makan sehat untuk keluarga"
                   width={1200}
                   height={1517}

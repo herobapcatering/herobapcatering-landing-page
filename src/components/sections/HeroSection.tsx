@@ -49,11 +49,11 @@ export function HeroSection() {
 
             {/* Supporting copy */}
             <p className="text-white/80 text-base lg:text-lg leading-relaxed mb-2 max-w-md mx-auto lg:mx-0">
-              Solusi katering sehat keluarga dengan hidangan rumahan rendah gula
+              Solusi catering sehat keluarga dengan hidangan rumahan rendah gula
               dan garam.
             </p>
             <p className="text-white/70 text-base lg:text-lg leading-relaxed mb-8 max-w-md mx-auto lg:mx-0">
-              Nikmati kemudahan pemesanan dan pemantauan kesehatan dalam satu
+              Nikmati kemudahan pemesanan dan pemantauan kesehatan melalui satu
               aplikasi.
             </p>
 

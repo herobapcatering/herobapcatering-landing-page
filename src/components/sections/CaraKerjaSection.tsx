@@ -122,7 +122,7 @@ export function CaraKerjaSection() {
             </div>
             <div className="p-6 pt-3">
               <p className="text-[#4A4A6A] text-sm leading-relaxed">
-                Pengingat jadwal makan dan minum obat melalui aplikasi HEROBAP — supaya kamu tidak pernah lupa menjaga kesehatan.
+                Pengingat jadwal makan dan minum obat melalui aplikasi HEROBAP.
               </p>
             </div>
           </article>
@@ -173,7 +173,7 @@ export function CaraKerjaSection() {
                 Pilih Kemasan, Peduli Lingkungan.
               </h3>
               <p className="text-[#4A4A6A] text-sm leading-relaxed">
-                Tersedia pilihan kemasan stainless steel yang dapat digunakan kembali — ramah lingkungan tanpa mengurangi kenyamanan kamu.
+                Tersedia kemasan stainless steel yang lebih ramah lingkungan.
               </p>
             </div>
             <div className="relative w-full aspect-[4/3] md:aspect-auto md:h-full min-h-[220px] order-2">

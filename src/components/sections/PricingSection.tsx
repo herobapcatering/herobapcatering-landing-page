@@ -29,10 +29,11 @@ const PACKAGES: PkgDef[] = [
     name: "Trial",
     subtitle: "Kenali cita rasa HEROBAP.",
     originalPrice: null,
-    promoPrice: "Rp50.000",
+    promoPrice: "Rp49.999",
     saving: null,
-    priceNote: "1 porsi untuk satu kali makan.",
+    priceNote: null,
     features: [
+      "1 porsi untuk satu kali makan",
       "Pilih makan siang atau malam",
       "Gratis biaya pengiriman",
     ],
@@ -42,15 +43,14 @@ const PACKAGES: PkgDef[] = [
     highlight: true,
     badge: "Rekomendasi",
     name: "Bulanan Combo",
-    subtitle: "Hemat Paling Banyak, Nikmati Lebih Banyak!",
+    subtitle: "Makan siang dan malam untuk 20 hari kerja.",
     originalPrice: "Rp3.000.000",
     promoPrice: "Rp2.839.999",
-    saving: "Hemat Rp160.001",
-    priceNote: null,
+    saving: "Hemat Rp160.000",
+    priceNote: "Hanya Rp71.000 per porsi",
     features: [
-      "40 kali makan",
-      "20 hari kerja dalam sebulan",
-      "Makan siang dan malam",
+      "40 porsi / 20 hari kerja",
+      "2 porsi per hari",
       "Gratis biaya pengiriman",
     ],
   },
@@ -59,15 +59,14 @@ const PACKAGES: PkgDef[] = [
     highlight: false,
     badge: null,
     name: "Bulanan",
-    subtitle: "Makan lebih terencana, hari lebih nyaman!",
+    subtitle: "Jadwalkan makananmu untuk 20 hari kerja.",
     originalPrice: "Rp1.500.000",
     promoPrice: "Rp1.449.999",
-    saving: "Hemat Rp50.001",
-    priceNote: null,
+    saving: "Hemat Rp50.000",
+    priceNote: "Hanya Rp72.500 per porsi",
     features: [
-      "20 kali makan",
-      "20 hari kerja dalam sebulan",
-      "Pilih makan siang atau malam",
+      "20 porsi / 20 hari kerja",
+      "1 porsi per hari, pilih makan siang atau malam",
       "Gratis biaya pengiriman",
     ],
   },
@@ -76,15 +75,14 @@ const PACKAGES: PkgDef[] = [
     highlight: false,
     badge: null,
     name: "Mingguan Combo",
-    subtitle: "Lebih lengkap, lebih hemat untuk lima hari!",
+    subtitle: "Makan siang dan malam selama lima hari.",
     originalPrice: "Rp750.000",
     promoPrice: "Rp734.999",
-    saving: "Hemat Rp15.001",
-    priceNote: null,
+    saving: "Hemat Rp15.000",
+    priceNote: "Hanya Rp73.500 per porsi",
     features: [
-      "10 kali makan",
-      "5 hari kerja",
-      "Makan siang dan malam",
+      "10 porsi / 5 hari kerja",
+      "2 porsi per hari",
       "Gratis biaya pengiriman",
     ],
   },
@@ -93,15 +91,14 @@ const PACKAGES: PkgDef[] = [
     highlight: false,
     badge: null,
     name: "Mingguan",
-    subtitle: "Lebih praktis, makan enak setiap hari!",
+    subtitle: "Satu waktu makan, siap selama lima hari.",
     originalPrice: null,
     promoPrice: "Rp375.000",
     saving: null,
     priceNote: null,
     features: [
-      "5 kali makan",
-      "5 hari kerja",
-      "Pilih makan siang atau malam",
+      "5 porsi / 5 hari kerja",
+      "1 porsi per hari: pilih makan siang atau malam",
       "Gratis biaya pengiriman",
     ],
   },
@@ -155,10 +152,10 @@ export function PricingSection() {
         {/* Header */}
         <div className="text-center mb-10 md:mb-14">
           <span className="inline-block mb-3 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest bg-[#0A5DA6]/10 text-[#0A5DA6]">
-            Pilihan Berlangganan
+            Lihat Paket
           </span>
           <h2 className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl text-[#343B43] leading-tight mb-4">
-            Pilihan Sehat untuk Setiap Kebutuhan.
+            Pilihan Paket
           </h2>
           <p
             className="text-[#4A4A6A] text-base md:text-lg max-w-xl mx-auto"

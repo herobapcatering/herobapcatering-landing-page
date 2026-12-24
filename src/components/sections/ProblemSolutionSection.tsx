@@ -14,10 +14,10 @@ export function ProblemSolutionSection() {
             <div className="order-1">
               <div className="relative w-full overflow-hidden rounded-2xl">
                 <Image
-                  src="/img/redesign/problem.webp"
+                  src="/img/redesign/keluarga-herobap.webp"
                   alt="Keluarga HEROBAP menerima hidangan sehat — solusi makan sehat untuk keluarga"
-                  width={1119}
-                  height={1406}
+                  width={1200}
+                  height={1517}
                   className="w-full h-auto object-cover"
                   sizes="(max-width: 1023px) 100vw, 50vw"
                 />
@@ -27,19 +27,16 @@ export function ProblemSolutionSection() {
             {/* Text */}
             <div className="order-2 text-center lg:text-left">
               <span className="inline-block mb-4 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest bg-[#0A5DA6]/10 text-[#0A5DA6]">
-                Kami Bersamamu
+                Kami Memahami
               </span>
               <h2
                 id="problem-heading"
                 className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#0A5DA6] leading-tight mb-5"
               >
-                Menyiapkan Makanan Sehat Untuk Keluarga Tidak Selalu Mudah
+                Menyiapkan Makanan Sehat untuk Keluarga Tidak Selalu Mudah
               </h2>
               <p className="text-[#343B43] text-base leading-relaxed mb-4">
-                Setiap anggota keluarga memiliki kebutuhan nutrisi yang berbeda. Menemukan menu yang sesuai sekaligus menyiapkan makanan enak bisa menyita waktu, terutama di tengah kesibukan sehari-hari.
-              </p>
-              <p className="text-[#4A4A6A] text-base leading-relaxed">
-                HEROBAP hadir untuk meringankan beban itu — dengan hidangan rumahan yang lezat, bernutrisi, dan disesuaikan dengan kondisi kesehatan keluargamu.
+                Setiap anggota keluarga memiliki kebutuhan nutrisi yang berbeda. Menentukan menu yang sesuai sekaligus menyiapkan makanan setiap hari bisa menyita waktu, terutama di tengah kesibukan sehari-hari.
               </p>
             </div>
           </div>
@@ -54,16 +51,16 @@ export function ProblemSolutionSection() {
             {/* Text — order-1 on all screens; image follows on mobile */}
             <div className="order-2 lg:order-1 text-center lg:text-left">
               <span className="inline-block mb-4 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest bg-[#0A5DA6]/10 text-[#0A5DA6]">
-                Hadir Bersama HEROBAP
+                Ditemani HEROBAP
               </span>
               <h2
                 id="solution-heading"
                 className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#343B43] leading-tight mb-5"
               >
-                Makanan Sehat Lebih Praktis.
+                Makan Sehat Lebih Praktis
               </h2>
               <p className="text-[#343B43] text-base leading-relaxed mb-4">
-                HEROBAP menghadirkan makanan sehat bercita rasa keluarga dengan pilihan menu yang beragam. Menu dapat disesuaikan dengan kebutuhan nutrisi keluarga, dilengkapi konsultasi gizi gratis dan aplikasi pemantau pola makan sehat.
+                HEROBAP menghadirkan makanan sehat bercita rasa rumahan sesuai kebutuhan nutrisi keluarga, dilengkapi konsultasi gizi dan aplikasi pendukung pola makan sehat.
               </p>
             </div>
 
@@ -71,10 +68,10 @@ export function ProblemSolutionSection() {
             <div className="order-1 lg:order-2">
               <div className="relative w-full overflow-hidden rounded-2xl">
                 <Image
-                  src="/img/redesign/solution.webp"
+                  src="/img/redesign/menu-herobap.webp"
                   alt="Menu katering sehat HEROBAP — bento tray stainless dengan nasi merah, protein dan sayuran"
-                  width={1672}
-                  height={940}
+                  width={1600}
+                  height={891}
                   className="w-full h-auto object-cover"
                   sizes="(max-width: 1023px) 100vw, 50vw"
                 />

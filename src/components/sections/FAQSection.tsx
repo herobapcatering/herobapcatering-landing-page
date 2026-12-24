@@ -6,44 +6,34 @@ import { trackFaqOpen } from "@/lib/analytics";
 
 const FAQ_ITEMS = [
   {
-    id: "faq-herobap-audience",
-    question: "Apakah HEROBAP hanya untuk penderita yang memiliki tekanan darah tinggi dan gula darah tinggi?",
-    answer: "Tidak, HEROBAP juga dapat menjadi pilihan bagi individu dan keluarga yang ingin menjalani pola makan lebih sehat dan terencana.",
-  },
-  {
-    id: "faq-menu-nutrisi",
-    question: "Apakah menu HEROBAP bisa disesuaikan dengan kebutuhan nutrisi?",
-    answer: "Ya. HEROBAP menyediakan pilihan menu yang dirancang dengan mempertimbangkan kebutuhan nutrisi pelanggan, khususnya kebutuhan rendah gula dan rendah natrium.",
-  },
-  {
-    id: "faq-ongkir",
-    question: "Berapa maksimal jarak bebas ongkir?",
-    answer: "Jarak maksimal bebas ongkir adalah 10 KM.",
-  },
-  {
-    id: "faq-langganan",
-    question: "Bagaimana sistem langganan HEROBAP?",
-    answer: "HEROBAP mempunyai sistem langganan 1 minggu dan 1 bulan pada hari kerja.",
-  },
-  {
-    id: "faq-hari-libur",
-    question: "Apakah bisa berlangganan untuk Hari Libur (Sabtu/Minggu)?",
-    answer: "Bisa, ada pilihan tambahan untuk Hari Libur jika ingin menambah hari langganan.",
-  },
-  {
-    id: "faq-estimasi-pengantaran",
-    question: "Kapan estimasi pengantaran HEROBAP?",
-    answer: "Estimasi jam pengantaran makanan untuk makan siang atau lunch sebelum jam 13:00 dan makan malam atau dinner sebelum jam 18:00.",
-  },
-  {
     id: "faq-aplikasi",
     question: "Apa fungsi aplikasi HEROBAP?",
     answer: "Aplikasi HEROBAP membantu pelanggan melakukan konsultasi gizi, pemesanan makanan, melihat informasi nutrisi, serta mencatat dan memantau tekanan darah dan kadar gula darah.",
   },
   {
-    id: "faq-8",
-    question: "Apakah HEROBAP dapat menggantikan pengobatan dokter?",
-    answer: "Tidak. HEROBAP merupakan layanan pendukung pola makan sehat dan bukan pengganti pengobatan atau konsultasi medis. Pelanggan tetap perlu mengikuti arahan tenaga kesehatan yang menangani kondisinya.",
+    id: "faq-menu-nutrisi",
+    question: "Apakah menu bisa disesuaikan dengan kebutuhan saya?",
+    answer: "Ceritakan kebutuhan makan dan preferensimu saat konsultasi di awal. Tim kami akan membantu menjelaskan pilihan menu serta penyesuaian yang tersedia pada saat pendaftaran.",
+  },
+  {
+    id: "faq-paket",
+    question: "Apa saja pilihan paket HEROBAP?",
+    answer: "Tersedia paket Trial untuk satu kali makan bagi Anda yang masih penasaran, Mingguan untuk 5 hari kerja, dan Bulanan untuk 20 hari kerja. Terdapat pilihan makan siang, makan malam, atau paket Combo yang mencakup keduanya.",
+  },
+  {
+    id: "faq-ongkir",
+    question: "Di mana area pengiriman HEROBAP? Apakah ada biaya ongkir?",
+    answer: "HEROBAP direncanakan untuk melayani Bintaro dan sekitarnya, dengan gratis ongkir hingga radius 10 km dari titik layanan.",
+  },
+  {
+    id: "faq-estimasi-pengantaran",
+    question: "Kapan makanan diantar? Apakah tersedia saat akhir pekan?",
+    answer: "Pengiriman direncanakan pada hari Senin–Jumat, sebelum pukul 13.00 WIB untuk makan siang dan 18.00 WIB untuk makan malam. Pelanggan aktif dapat memilih tambahan layanan akhir pekan. Jadwal final akan dikonfirmasi saat peluncuran.",
+  },
+  {
+    id: "faq-langganan",
+    question: "Bagaimana cara mulai berlangganan?",
+    answer: "HEROBAP saat ini berada dalam tahap pre-launch. Isi formulir pendaftaran untuk mendapatkan informasi peluncuran, pilihan paket, dan penawaran khusus pendaftar awal.",
   },
 ];
 

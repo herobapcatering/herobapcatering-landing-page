@@ -4,10 +4,10 @@ import Image from "next/image";
 function UspBadge({ number, label }: { number: string; label: string }) {
   return (
     <div className="inline-flex items-center gap-2 mb-3">
-      <span className="inline-flex items-center justify-center w-7 h-7 rounded-full text-xs font-bold bg-[#96A61F]/15 text-[#96A61F] flex-shrink-0">
+      <span className="inline-flex items-center justify-center w-7 h-7 rounded-full text-xs font-bold bg-[#0A5DA6]/15 text-[#0A5DA6] flex-shrink-0">
         {number}
       </span>
-      <span className="text-xs font-semibold uppercase tracking-widest text-[#96A61F]">
+      <span className="text-xs font-semibold uppercase tracking-widest text-[#0A5DA6]">
         {label}
       </span>
     </div>
@@ -52,12 +52,12 @@ export function CaraKerjaSection() {
                 Konsultasi menu bersama ahli gizi kami untuk membantu menentukan menu sesuai kebutuhan nutrisi keluarga.
               </p>
             </div>
-            <div className="relative w-full aspect-[4/3] md:aspect-auto md:h-full min-h-[220px]">
+            <div className="relative w-full aspect-[3/2]">
               <Image
                 src="/img/redesign/usp-pengertian.webp"
                 alt="Ahli gizi HEROBAP melakukan konsultasi nutrisi personal dengan pelanggan"
                 fill
-                className="object-cover"
+                className="object-contain"
                 sizes="(max-width: 767px) 100vw, 50vw"
               />
             </div>
@@ -81,12 +81,12 @@ export function CaraKerjaSection() {
                 Nikmati Menu Personal Bercita Rasa Rumahan.
               </h3>
             </div>
-            <div className="relative w-full aspect-[16/9] flex-1">
+            <div className="relative w-full aspect-[1400/784] flex-1">
               <Image
                 src="/img/redesign/usp-rasa-bawang-goreng.webp"
                 alt="Menu katering HEROBAP — hidangan rendah gula dan garam bercita rasa rumahan"
                 fill
-                className="object-cover"
+                className="object-contain"
                 sizes="(max-width: 767px) 100vw, 50vw"
               />
             </div>
@@ -111,12 +111,12 @@ export function CaraKerjaSection() {
                 Jaga Rutinitas Harian.
               </h3>
             </div>
-            <div className="relative w-full aspect-[16/9] flex-1">
+            <div className="relative w-full aspect-[3/2] flex-1 bg-white">
               <Image
                 src="/img/redesign/usp-pengingat.webp"
                 alt="Fitur pengingat aplikasi HEROBAP — notifikasi jadwal minum obat dan waktu makan"
                 fill
-                className="object-cover object-top"
+                className="object-contain"
                 sizes="(max-width: 767px) 100vw, 50vw"
               />
             </div>
@@ -128,22 +128,22 @@ export function CaraKerjaSection() {
           </article>
         </div>
 
-        {/* Card 04 — full-width, light blue, image left text right */}
+        {/* Card 04 — full-width, light blue, image above text */}
         <article
           className="bg-[#E7EFF8] rounded-2xl overflow-hidden"
           aria-labelledby="usp-pemantau-heading"
         >
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-0 items-center">
-            <div className="relative w-full aspect-[4/3] md:aspect-auto md:h-full min-h-[220px] order-1">
+          <div className="flex flex-col">
+            <div className="relative w-full aspect-[2048/890]">
               <Image
                 src="/img/redesign/usp-pemantau.webp"
                 alt="Aplikasi HEROBAP — tampilan pemantauan nutrisi, riwayat kesehatan dan konsultasi gizi"
                 fill
-                className="object-cover"
-                sizes="(max-width: 767px) 100vw, 50vw"
+                className="object-contain"
+                sizes="(max-width: 1023px) 100vw, 960px"
               />
             </div>
-            <div className="p-7 md:p-10 order-2 text-left">
+            <div className="p-7 md:p-10 text-left">
               <UspBadge number="04" label="Pahlawan Pemantau" />
               <h3
                 id="usp-pemantau-heading"
@@ -176,12 +176,12 @@ export function CaraKerjaSection() {
                 Tersedia kemasan stainless steel yang lebih ramah lingkungan.
               </p>
             </div>
-            <div className="relative w-full aspect-[4/3] md:aspect-auto md:h-full min-h-[220px] order-2">
+            <div className="relative w-full aspect-[1400/640] order-2">
               <Image
                 src="/img/redesign/usp-stainless.webp"
                 alt="Kemasan stainless steel reusable HEROBAP — pilihan ramah lingkungan"
                 fill
-                className="object-cover"
+                className="object-contain"
                 sizes="(max-width: 767px) 100vw, 50vw"
               />
             </div>

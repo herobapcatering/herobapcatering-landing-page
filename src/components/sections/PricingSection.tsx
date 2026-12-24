@@ -154,7 +154,7 @@ export function PricingSection() {
           <span className="inline-block mb-3 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest bg-[#0A5DA6]/10 text-[#0A5DA6]">
             Lihat Paket
           </span>
-          <h2 className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl text-[#343B43] leading-tight mb-4">
+          <h2 className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl text-[#0A5DA6] leading-tight mb-4">
             Pilihan Paket
           </h2>
           <p

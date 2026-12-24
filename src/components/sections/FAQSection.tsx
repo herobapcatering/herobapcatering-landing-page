@@ -107,7 +107,7 @@ export function FAQSection() {
             <span className="inline-block mb-3 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest bg-[#0A5DA6]/10 text-[#0A5DA6]">
               Frequently Asked Questions (FAQ)
             </span>
-            <h2 className="font-heading font-bold text-2xl sm:text-3xl text-[#343B43] leading-tight mb-6">
+            <h2 className="font-heading font-bold text-2xl sm:text-3xl text-[#0A5DA6] leading-tight mb-6">
               Kenali HEROBAP Lebih Dekat Sebelum Memulai.
             </h2>
 

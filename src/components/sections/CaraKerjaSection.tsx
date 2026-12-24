@@ -111,9 +111,9 @@ export function CaraKerjaSection() {
                 Jaga Rutinitas Harian.
               </h3>
             </div>
-            <div className="relative w-full aspect-[3/2] flex-1 bg-white">
+            <div className="relative w-full aspect-[4/3] flex-1 bg-white">
               <Image
-                src="/img/redesign/usp-pengingat.webp"
+                src="/img/redesign/usp-pengingat-v2.webp"
                 alt="Fitur pengingat aplikasi HEROBAP — notifikasi jadwal minum obat dan waktu makan"
                 fill
                 className="object-contain"

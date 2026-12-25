@@ -146,7 +146,7 @@ export function PricingSection() {
   };
 
   return (
-    <section id="paket" className="bg-[#FAFAFA] py-14 md:py-20">
+    <section id="paket" className="scroll-mt-24 bg-[#FAFAFA] py-14 md:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
 
         {/* Header */}

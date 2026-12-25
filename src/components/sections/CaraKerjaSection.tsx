@@ -16,7 +16,7 @@ function UspBadge({ number, label }: { number: string; label: string }) {
 
 export function CaraKerjaSection() {
   return (
-    <div id="cara-kerja" className="bg-[#0A5DA6]">
+    <div id="cara-kerja" className="scroll-mt-24 bg-[#0A5DA6]">
 
       {/* Header */}
       <div className="py-10 md:py-12 text-center px-4">

@@ -98,7 +98,7 @@ export function FAQSection() {
   };
 
   return (
-    <section id="faq" className="bg-[#F8F4EF] py-16 md:py-20">
+    <section id="faq" className="scroll-mt-24 bg-[#F8F4EF] py-16 md:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-10 lg:gap-16 items-start">
 

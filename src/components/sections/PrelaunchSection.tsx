@@ -146,7 +146,7 @@ export function PrelaunchSection() {
   /* ── Success state ── */
   if (formState === "success") {
     return (
-      <section id="daftar" className="bg-[#F8F4EF] py-8 md:py-10">
+      <section id="daftar" className="scroll-mt-24 bg-[#F8F4EF] py-8 md:py-10">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div
             ref={successRef}
@@ -202,7 +202,7 @@ export function PrelaunchSection() {
 
   /* ── Form state ── */
   return (
-    <section id="daftar" className="bg-[#F8F4EF] py-8 md:py-10">
+    <section id="daftar" className="scroll-mt-24 bg-[#F8F4EF] py-8 md:py-10">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
 
         {/* Card */}

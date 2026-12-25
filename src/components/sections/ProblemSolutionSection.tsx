@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export function ProblemSolutionSection() {
   return (
-    <div id="tentang-kami">
+    <div id="tentang-kami" className="scroll-mt-24">
 
       {/* ── Block 1: Problem — image left, text right ── */}
       <section className="bg-[#F8F4EF] py-10 md:py-14" aria-labelledby="problem-heading">

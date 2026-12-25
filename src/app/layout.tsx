@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Poppins, DM_Sans } from "next/font/google";
 import "./globals.css";
+import { MetaPixel } from "@/components/MetaPixel";
 
 const poppins = Poppins({
   weight: ["400", "500", "600", "700", "800"],
@@ -80,6 +81,7 @@ export default function RootLayout({
     >
       <body className="min-h-screen flex flex-col antialiased">
         {children}
+        <MetaPixel />
       </body>
     </html>
   );

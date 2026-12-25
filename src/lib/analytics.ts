@@ -7,6 +7,7 @@
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
+    fbq?: (...args: unknown[]) => void;
     dataLayer?: unknown[];
   }
 }
@@ -50,6 +51,7 @@ export function trackHeroCtaClick(ctaLabel: string) {
 
 /** Fired when the user first interacts with any form field */
 export function trackFormStart() {
+  window.fbq?.("trackCustom", "form_start");
   pushEvent("form_start", {
     event_category: "form",
     event_label: "pre_launch_registration",
@@ -61,6 +63,7 @@ export function trackFormStart() {
  * Do NOT fire this on form submission — only on successful server response.
  */
 export function trackGenerateLead() {
+  window.fbq?.("track", "Lead");
   pushEvent("generate_lead", {
     event_category: "conversion",
     event_label: "pre_launch",

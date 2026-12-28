@@ -19,6 +19,9 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
+  other: {
+    "facebook-domain-verification": "xodact3r0sa0kp80jdx6kvxxfyz7gw",
+  },
   icons: {
     icon: [{ url: "/favicon.png", sizes: "16x16", type: "image/png" }],
     shortcut: "/favicon.png",
@@ -36,7 +39,7 @@ export const metadata: Metadata = {
     "makanan sehat Bintaro",
     "catering rumahan",
   ],
-  metadataBase: new URL("https://herobap.id"),
+  metadataBase: new URL("https://herobap.my.id"),
   alternates: {
     canonical: "/",
   },
@@ -44,7 +47,7 @@ export const metadata: Metadata = {
     title: "HEROBAP | Catering Sehat di Bintaro untuk Pola Makan Terencana",
     description:
       "Kenali HEROBAP, catering sehat bercita rasa rumahan dengan pilihan paket mingguan dan bulanan. Segera hadir di Bintaro. Daftar pre-launch sekarang.",
-    url: "https://herobap.id",
+    url: "https://herobap.my.id",
     siteName: "HEROBAP",
     locale: "id_ID",
     type: "website",

@@ -23,7 +23,7 @@ const FAQ_ITEMS = [
   {
     id: "faq-ongkir",
     question: "Di mana area pengiriman HEROBAP? Apakah ada biaya ongkir?",
-    answer: "HEROBAP direncanakan untuk melayani Bintaro dan sekitarnya, dengan gratis ongkir hingga radius 10 km dari titik layanan.",
+    answer: "HEROBAP direncanakan untuk melayani Bintaro dan sekitarnya, dengan bebas biaya pengiriman hingga radius 10 km dari titik layanan.",
   },
   {
     id: "faq-estimasi-pengantaran",

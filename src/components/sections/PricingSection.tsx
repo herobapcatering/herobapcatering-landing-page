@@ -35,7 +35,7 @@ const PACKAGES: PkgDef[] = [
     features: [
       "1 porsi untuk satu kali makan",
       "Pilih makan siang atau malam",
-      "Gratis biaya pengiriman",
+      "Bebas biaya pengiriman",
     ],
   },
   {
@@ -51,7 +51,7 @@ const PACKAGES: PkgDef[] = [
     features: [
       "40 porsi / 20 hari kerja",
       "2 porsi per hari",
-      "Gratis biaya pengiriman",
+      "Bebas biaya pengiriman",
     ],
   },
   {
@@ -67,7 +67,7 @@ const PACKAGES: PkgDef[] = [
     features: [
       "20 porsi / 20 hari kerja",
       "1 porsi per hari, pilih makan siang atau malam",
-      "Gratis biaya pengiriman",
+      "Bebas biaya pengiriman",
     ],
   },
   {
@@ -83,7 +83,7 @@ const PACKAGES: PkgDef[] = [
     features: [
       "10 porsi / 5 hari kerja",
       "2 porsi per hari",
-      "Gratis biaya pengiriman",
+      "Bebas biaya pengiriman",
     ],
   },
   {
@@ -99,7 +99,7 @@ const PACKAGES: PkgDef[] = [
     features: [
       "5 porsi / 5 hari kerja",
       "1 porsi per hari: pilih makan siang atau malam",
-      "Gratis biaya pengiriman",
+      "Bebas biaya pengiriman",
     ],
   },
   {
@@ -115,7 +115,7 @@ const PACKAGES: PkgDef[] = [
     features: [
       "Sabtu dan/atau Minggu",
       "1–4 kali makan",
-      "Gratis biaya pengiriman",
+      "Bebas biaya pengiriman",
     ],
   },
 ];

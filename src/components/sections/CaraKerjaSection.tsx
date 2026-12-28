@@ -152,7 +152,7 @@ export function CaraKerjaSection() {
                 Pantau Perkembangan Kesehatan Lebih Mudah.
               </h3>
               <p className="text-[#4A4A6A] text-sm leading-relaxed">
-                Catat menu, pantau kalori, dan catatan kesehatan keluarga dalam satu aplikasi — konsultasi gizi gratis dari ahli kami.
+                Catat menu, pantau kalori, dan catatan kesehatan keluarga dalam satu aplikasi — konsultasi gizi dari ahli kami.
               </p>
             </div>
           </div>

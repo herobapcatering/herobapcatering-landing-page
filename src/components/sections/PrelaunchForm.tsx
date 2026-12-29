@@ -120,6 +120,7 @@ export function PrelaunchForm() {
       const payload = {
         fullName: formData.fullName.trim(),
         instagramUsername: normalizeInstagram(formData.instagramUsername),
+        consent: formData.consent,
         consentVersion: SITE_CONFIG.consentVersion,
         source: urlParams.get("utm_source") || document.referrer || "direct",
         utmSource: urlParams.get("utm_source") || null,
@@ -139,7 +140,9 @@ export function PrelaunchForm() {
 
       if (response.ok && result.success) {
         // Only fire generate_lead after confirmed server success
-        trackGenerateLead();
+        if (result.isNewLead === true) {
+          trackGenerateLead();
+        }
         setFormState("success");
         setTimeout(() => successRef.current?.focus(), 50);
       } else if (response.status === 429) {
@@ -149,8 +152,7 @@ export function PrelaunchForm() {
         setFormState("error");
       } else if (response.status === 409) {
         // Duplicate: don't leak whether user is already registered
-        // Show success to avoid leaking list membership
-        trackGenerateLead();
+        // Show success to avoid leaking list membershipA
         setFormState("success");
         setTimeout(() => successRef.current?.focus(), 50);
       } else {

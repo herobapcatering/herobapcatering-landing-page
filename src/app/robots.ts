@@ -5,8 +5,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/api/", "/kebijakan-privasi"],
+      disallow: ["/api/"],
     },
-    sitemap: "https://herobap.id/sitemap.xml",
+    sitemap: "https://www.herobap.my.id/sitemap.xml",
   };
 }
